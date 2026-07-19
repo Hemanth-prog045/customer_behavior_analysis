@@ -170,6 +170,10 @@ The analysis provides insights into:
 
 B.Tech – Computer Science & Engineering (Artificial Intelligence & Machine Learning)
 
+GitHub: https://github.com/Hemanth-prog045
+
+LinkedIn: https://www.linkedin.com/in/gadde-hemanth-128b54272/
+
 📍 Telangana, India
 
 ---
